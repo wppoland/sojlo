@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'All PRO features run on the free rules engine.',
-        'pl' => 'Wszystkie funkcje PRO działają na darmowym silniku reguł.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Rules on the product editor', 'desc' => 'Set a product\'s min, max and step on its own Inventory tab instead of adding a product-scoped row to the rules table. The free plugin already supports per-product rules; this changes where you set them.'],
