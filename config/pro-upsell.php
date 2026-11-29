@@ -37,8 +37,8 @@ return [
             'pl' => ['title' => 'Import zbiorczy', 'desc' => 'Importuj nadpisania min, max i krok per produkt z CSV na ekranie WooCommerce > Sojlo Bulk Import.'],
         ],
         [
-            'en' => ['title' => 'Conditional rules', 'desc' => 'Apply rules only when the cart matches a subtotal, item-count, product-ID or category-ID condition on WooCommerce > Sojlo Conditions.'],
-            'pl' => ['title' => 'Reguły warunkowe', 'desc' => 'Stosuj reguły tylko gdy koszyk pasuje do warunku subtotalu, liczby sztuk, ID produktu lub ID kategorii - ekran WooCommerce > Sojlo Conditions.'],
+            'en' => ['title' => 'Conditional rules', 'desc' => 'Apply rules only when the customer role, a product or category in the cart, a minimum subtotal or the shipping country matches, on WooCommerce > Sojlo Conditions.'],
+            'pl' => ['title' => 'Reguły warunkowe', 'desc' => 'Stosuj reguły tylko wtedy, gdy pasuje rola klienta, produkt lub kategoria w koszyku, minimalna wartość koszyka albo kraj wysyłki. Ekran WooCommerce > Sojlo Conditions.'],
         ],
     ],
 ];

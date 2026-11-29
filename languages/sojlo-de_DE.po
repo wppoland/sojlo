@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Plogins Minimum for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sojlo\n"
-"POT-Creation-Date: 2026-10-05T11:15:19+00:00\n"
+"POT-Creation-Date: 2026-11-28T21:37:49+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:24:08+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -63,7 +63,7 @@ msgstr "Sojlo: Regeln für die Mindestbestellung"
 msgid "Sojlo"
 msgstr "Sojlo"
 
-#: src/Rules/Admin.php:166 src/Rules/Admin.php:381
+#: src/Rules/Admin.php:166 src/Rules/Admin.php:415
 msgid "Remove"
 msgstr "Entfernen"
 
@@ -71,19 +71,19 @@ msgstr "Entfernen"
 msgid "Target ID"
 msgstr "Ziel-ID"
 
-#: src/Rules/Admin.php:168 src/Rules/Admin.php:270
+#: src/Rules/Admin.php:168 src/Rules/Admin.php:272
 msgid "Scope"
 msgstr "Umfang"
 
-#: src/Rules/Admin.php:169 src/Rules/Admin.php:272
+#: src/Rules/Admin.php:169 src/Rules/Admin.php:274
 msgid "Min"
 msgstr "Min"
 
-#: src/Rules/Admin.php:170 src/Rules/Admin.php:273
+#: src/Rules/Admin.php:170 src/Rules/Admin.php:275
 msgid "Max"
 msgstr "Max"
 
-#: src/Rules/Admin.php:171 src/Rules/Admin.php:274
+#: src/Rules/Admin.php:171 src/Rules/Admin.php:276
 msgid "Step"
 msgstr "Schritt"
 
@@ -99,51 +99,51 @@ msgstr "Spezifisches Produkt"
 msgid "Product category"
 msgstr "Produktkategorie"
 
-#: src/Rules/Admin.php:209
+#: src/Rules/Admin.php:211
 msgid ""
 "Define quantity rules and a minimum order total. Rules are enforced when "
-"products are added to the cart and again at checkout, with clear notices that"
-" block checkout until every rule is satisfied."
+"products are added to the cart and again at checkout, with clear notices "
+"that block checkout until every rule is satisfied."
 msgstr ""
 "Definiere Mengenregeln und einen Mindestbestellwert. Regeln werden "
 "durchgesetzt, wenn Produkte in den Warenkorb gelegt werden und erneut an der "
 "Kasse, mit klaren Hinweisen, die den Checkout blockieren, bis alle Regeln "
 "erfüllt sind."
 
-#: src/Rules/Admin.php:218
+#: src/Rules/Admin.php:220
 msgid "Enforcement"
 msgstr "Durchsetzung"
 
-#: src/Rules/Admin.php:228
+#: src/Rules/Admin.php:230
 msgid "Enforce quantity and order-total rules."
 msgstr "Setze Mengen- und Bestellgesamtregeln durch."
 
-#: src/Rules/Admin.php:230
+#: src/Rules/Admin.php:232
 msgid ""
-"Master switch. Turn this off to keep your rules saved but stop enforcing them"
-" at the cart and checkout."
+"Master switch. Turn this off to keep your rules saved but stop enforcing "
+"them at the cart and checkout."
 msgstr ""
 "Hauptschalter. Deaktiviere diese Option, damit deine Regeln gespeichert "
 "bleiben, sie aber nicht mehr im Warenkorb und an der Kasse durchgesetzt "
 "werden."
 
-#: src/Rules/Admin.php:236
+#: src/Rules/Admin.php:238
 msgid "Minimum order total"
 msgstr "Mindestbestellwert"
 
-#: src/Rules/Admin.php:249
+#: src/Rules/Admin.php:251
 msgid ""
-"The smallest cart subtotal a customer can check out with. Set to 0 to disable"
-" the order-total rule."
+"The smallest cart subtotal a customer can check out with. Set to 0 to "
+"disable the order-total rule."
 msgstr ""
-"Die kleinste Warenkorb-Zwischensumme, mit der ein Kunde zur Kasse gehen kann."
-" Auf 0 setzen, um die Bestellsummenregel zu deaktivieren."
+"Die kleinste Warenkorb-Zwischensumme, mit der ein Kunde zur Kasse gehen "
+"kann. Auf 0 setzen, um die Bestellsummenregel zu deaktivieren."
 
-#: src/Rules/Admin.php:255
+#: src/Rules/Admin.php:257
 msgid "Quantity rules"
 msgstr "Mengenregeln"
 
-#: src/Rules/Admin.php:257
+#: src/Rules/Admin.php:259
 msgid ""
 "Each rule sets a floor, a ceiling and a step for how many units a customer "
 "can buy. When several rules could apply, the most specific one wins: a "
@@ -156,23 +156,23 @@ msgstr ""
 "Kategorieregel, die wiederum die globale Regel übertrifft. Lass jedes Feld "
 "auf 0, um diese Einschränkung zu ignorieren."
 
-#: src/Rules/Admin.php:262
+#: src/Rules/Admin.php:264
 msgid "No rules yet. Add your first quantity rule below."
 msgstr "Noch keine Regeln. Füge unten deine erste Mengenregel hinzu."
 
-#: src/Rules/Admin.php:266
+#: src/Rules/Admin.php:268
 msgid ""
 "Floor (min), ceiling (max) and step apply per scope. To target a single "
 "product or a category, paste its numeric ID, open the product or category in "
 "the editor and read the post or term ID from the URL (the post= or tag_ID= "
 "number)."
 msgstr ""
-"Untergrenze (min.), Obergrenze (max.) und Stufe gelten je Geltungsbereich. Um"
-" auf ein einzelnes Produkt oder eine Kategorie abzuzielen, füge dessen "
+"Untergrenze (min.), Obergrenze (max.) und Stufe gelten je Geltungsbereich. "
+"Um auf ein einzelnes Produkt oder eine Kategorie abzuzielen, füge dessen "
 "numerische ID ein, öffne das Produkt oder die Kategorie im Editor und lies "
 "die Beitrags- oder Begriffs-ID aus der URL (die post=- oder tag_ID=-Nummer)."
 
-#: src/Rules/Admin.php:270
+#: src/Rules/Admin.php:272
 msgid ""
 "Which products this rule covers: every product, one product, or a whole "
 "category."
@@ -180,7 +180,7 @@ msgstr ""
 "Welche Produkte diese Regel abdeckt: jedes Produkt, ein Produkt oder eine "
 "ganze Kategorie."
 
-#: src/Rules/Admin.php:271
+#: src/Rules/Admin.php:273
 msgid ""
 "The numeric ID of the product or category this rule targets. Ignored for the "
 "global scope."
@@ -188,23 +188,23 @@ msgstr ""
 "Die numerische ID des Produkts oder der Kategorie, auf die diese Regel "
 "abzielt. Wird für den globalen Bereich ignoriert."
 
-#: src/Rules/Admin.php:271
+#: src/Rules/Admin.php:273
 msgid "Product / Category ID"
 msgstr "Produkt-/Kategorie-ID"
 
-#: src/Rules/Admin.php:272
+#: src/Rules/Admin.php:274
 msgid "Floor: customers must buy at least this many. 0 sets no floor."
 msgstr ""
 "Untergrenze: Kunden müssen mindestens so viele kaufen. 0 legt keine "
 "Untergrenze fest."
 
-#: src/Rules/Admin.php:273
+#: src/Rules/Admin.php:275
 msgid "Ceiling: customers can buy at most this many. 0 sets no ceiling."
 msgstr ""
 "Obergrenze: Kunden können höchstens so viele kaufen. 0 legt keine Obergrenze "
 "fest."
 
-#: src/Rules/Admin.php:274
+#: src/Rules/Admin.php:276
 msgid ""
 "Quantity must be a multiple of this number, e.g. 6 forces 6, 12, 18. 0 or 1 "
 "allows any amount."
@@ -212,80 +212,98 @@ msgstr ""
 "Die Menge muss ein Vielfaches dieser Zahl sein, z.B. 6 erzwingt 6, 12, 18. 0 "
 "oder 1 erlaubt jede Menge."
 
-#: src/Rules/Admin.php:275
+#: src/Rules/Admin.php:277
 msgid "Actions"
 msgstr "Aktionen"
 
-#: src/Rules/Admin.php:286
+#: src/Rules/Admin.php:288
 msgid "+ Add rule"
 msgstr "+ Regel hinzufügen"
 
-#: src/Rules/Admin.php:291
+#: src/Rules/Admin.php:293
 msgid "Notice messages"
 msgstr "Hinweismeldungen"
 
-#: src/Rules/Admin.php:293
+#: src/Rules/Admin.php:295
 msgid ""
 "Shown to a customer when a rule is not met. Each {token} is swapped for the "
 "live value at checkout, so the message names the exact product and number."
 msgstr ""
-"Wird einem Kunden angezeigt, wenn eine Regel nicht erfüllt ist. Jeder {token}"
-" wird an der Kasse gegen den Live-Wert eingetauscht, sodass in der Nachricht "
-"das genaue Produkt und die genaue Nummer genannt werden."
+"Wird einem Kunden angezeigt, wenn eine Regel nicht erfüllt ist. Jeder "
+"{token} wird an der Kasse gegen den Live-Wert eingetauscht, sodass in der "
+"Nachricht das genaue Produkt und die genaue Nummer genannt werden."
 
-#. translators: 1: template with tokens, 2: the same message after tokens are
-#. filled in.
-#: src/Rules/Admin.php:299
+#. translators: 1: template with tokens, 2: the same message after tokens are filled in.
+#: src/Rules/Admin.php:301
 #, php-format
 msgid "Example: %1$s becomes %2$s"
 msgstr "Beispiel: %1$s wird zu %2$s"
 
-#: src/Rules/Admin.php:300 src/Rules/Settings.php:54
+#: src/Rules/Admin.php:302 src/Rules/Settings.php:53
 msgid "You must buy at least {min} of \"{product}\"."
 msgstr "Du musst mindestens {min} von „{product}“ kaufen."
 
-#: src/Rules/Admin.php:301
+#: src/Rules/Admin.php:303
 msgid "You must buy at least 6 of \"Espresso Beans\"."
 msgstr "Du musst mindestens 6 „Espressobohnen“ kaufen."
 
-#: src/Rules/Admin.php:309
+#: src/Rules/Admin.php:311
 msgid "Below minimum quantity"
 msgstr "Unterhalb der Mindestmenge"
 
-#: src/Rules/Admin.php:310
+#: src/Rules/Admin.php:312
 msgid "Above maximum quantity"
 msgstr "Oberhalb der Höchstmenge"
 
-#: src/Rules/Admin.php:311
+#: src/Rules/Admin.php:313
 msgid "Invalid step quantity"
 msgstr "Ungültige Schrittanzahl"
 
-#: src/Rules/Admin.php:312
+#: src/Rules/Admin.php:314
 msgid "Below minimum order total"
 msgstr "Unter dem Mindestbestellwert"
 
-#: src/Rules/Admin.php:340
+#: src/Rules/Admin.php:339
+msgid ""
+"Complementary integration: Shiplume - Shipping Progress Bar for WooCommerce"
+msgstr ""
+
+#: src/Rules/Admin.php:341
+msgid ""
+"Pair your minimum order rules with an interactive free shipping progress bar "
+"that nudges shoppers to add more to their cart."
+msgstr ""
+
+#: src/Rules/Admin.php:346
+msgid "Shiplume is active."
+msgstr ""
+
+#: src/Rules/Admin.php:351
+msgid "Explore Shiplume Progress Bar"
+msgstr ""
+
+#: src/Rules/Admin.php:374
 msgid "Rule scope"
 msgstr "Regelumfang"
 
-#: src/Rules/Admin.php:357
+#: src/Rules/Admin.php:391
 msgid "Target product or category ID"
 msgstr "Zielprodukt- oder Kategorie-ID"
 
-#: src/Rules/Admin.php:365
+#: src/Rules/Admin.php:399
 msgid "Minimum quantity"
 msgstr "Mindestmenge"
 
-#: src/Rules/Admin.php:371
+#: src/Rules/Admin.php:405
 msgid "Maximum quantity"
 msgstr "Maximale Menge"
 
-#: src/Rules/Admin.php:377
+#: src/Rules/Admin.php:411
 msgid "Step quantity"
 msgstr "Schrittmenge"
 
 #. translators: %s: list of available replacement tokens.
-#: src/Rules/Admin.php:415
+#: src/Rules/Admin.php:453
 #, php-format
 msgid "Available tokens: %s"
 msgstr "Verfügbare Token: %s"
@@ -336,15 +354,15 @@ msgstr "eine Lizenz, alle PRO-Funktionen"
 msgid "What %s adds"
 msgstr "Was %s ergänzt"
 
-#: src/Rules/Settings.php:55
+#: src/Rules/Settings.php:54
 msgid "You can buy at most {max} of \"{product}\"."
 msgstr "Du kannst höchstens {max} von „{product}“ kaufen."
 
-#: src/Rules/Settings.php:56
+#: src/Rules/Settings.php:55
 msgid "\"{product}\" must be bought in multiples of {step}."
 msgstr "„{product}“ muss in Vielfachen von {step} gekauft werden."
 
-#: src/Rules/Settings.php:57
+#: src/Rules/Settings.php:56
 msgid "Your order total must be at least {min} (currently {total})."
 msgstr ""
 "Die Gesamtsumme deiner Bestellung muss mindestens {min} (derzeit {total}) "
@@ -366,8 +384,8 @@ msgstr ""
 #~ "Minimum - Order Quantity Rules for WooCommerce requires WooCommerce to be "
 #~ "active."
 #~ msgstr ""
-#~ "Mindestbestellmengenregeln für WooCommerce erfordern, dass WooCommerce aktiv "
-#~ "ist."
+#~ "Mindestbestellmengenregeln für WooCommerce erfordern, dass WooCommerce "
+#~ "aktiv ist."
 
 #~ msgid "Minimum - Order Quantity Rules"
 #~ msgstr "Mindestbestellmengenregeln"
