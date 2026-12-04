@@ -28,6 +28,7 @@ $expected = [];
 foreach ([1, 2, 3] as $site) {
     array_push($expected, "{$site}:minimum_settings", "{$site}:minimum_db_version");
 }
+$expected[] = 'user:minimum_pro_banner_dismissed';
 sort($expected);
 sort($deleted);
 

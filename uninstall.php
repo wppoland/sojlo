@@ -2,7 +2,7 @@
 /**
  * Minimum uninstall routine.
  *
- * Removes plugin options when the user deletes the plugin. Minimum creates no
+ * Removes plugin options and the PRO notice dismissal user meta when the user deletes the plugin. Minimum creates no
  * custom tables; all data lives in wp_options.
  *
  * @package Minimum
@@ -29,3 +29,6 @@ if ( is_multisite() ) {
 } else {
 	minimum_uninstall_site();
 }
+
+// The PRO notice dismissal is user meta, which is global rather than per site.
+delete_metadata( 'user', 0, 'minimum_pro_banner_dismissed', '', true );

@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.9
+Stable tag: 1.1.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -95,7 +95,7 @@ Yes. Each notice has its own field on the settings screen. Tokens such as {min},
 Yes. The Enforcement switch on the settings screen stops rules being applied at the cart and checkout while keeping them saved.
 
 = What is left behind when I delete the plugin? =
-The uninstall step deletes the `minimum_settings` and `minimum_db_version` options. There are no custom tables, so nothing else is added to or left in your database.
+The uninstall step deletes the `minimum_settings` and `minimum_db_version` options and the `minimum_pro_banner_dismissed` user meta (stored when an admin dismisses the PRO notice). There are no custom tables, so nothing else is added to or left in your database.
 
 
 = Does this plugin work on WordPress Multisite? =
@@ -122,6 +122,9 @@ Sojlo stores its settings in your WordPress database and shows rule notices to s
 Full details: [plogins.com/sojlo/privacy/](https://plogins.com/sojlo/privacy/)
 
 == Changelog ==
+
+= 1.1.10 =
+* Fixed: deleting the plugin now also removes the stored dismissal of the PRO notice from user profiles.
 
 = 1.1.9 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
