@@ -115,6 +115,12 @@ Sojlo does not connect to any external services. Rules are evaluated against the
 
 Sojlo is fully translatable and ships the `sojlo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Sojlo stores its settings in your WordPress database and shows rule notices to shoppers at the cart and checkout; it stores no shopper data, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/sojlo/privacy/](https://plogins.com/sojlo/privacy/)
+
 == Changelog ==
 
 = 1.1.9 =
